@@ -1,0 +1,258 @@
+<mxfile host="app.diagrams.net" pages="2">
+  <diagram name="Page-1" id="BnwpiwColaDwIJ8kAHnd">
+    <mxGraphModel dx="1198" dy="418" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="t8vfXhUaZZzsTA9c30dv" name="Page-2">
+    <mxGraphModel dx="4211" dy="1493" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="EFDKomwwiPH8DELFn48Q-82" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=20;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-30" y="480" as="sourcePoint" />
+            <mxPoint x="-30" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-1" parent="1" style="html=1;whiteSpace=wrap;fontSize=20;" value="Backend (server)" vertex="1">
+          <mxGeometry height="50" width="700" x="-50" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-3" parent="1" style="html=1;whiteSpace=wrap;fontSize=20;" value="Frontend (client)" vertex="1">
+          <mxGeometry height="50" width="700" x="-785" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-4" parent="1" style="html=1;whiteSpace=wrap;fontSize=20;" value="User Interface" vertex="1">
+          <mxGeometry height="50" width="270" x="-1190" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-6" parent="1" style="html=1;whiteSpace=wrap;fontSize=20;" value="" vertex="1">
+          <mxGeometry height="180" width="180" x="470" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=20;" value="responses.json" vertex="1">
+          <mxGeometry height="30" width="60" x="530" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=20;" value="timeline dictionary" vertex="1">
+          <mxGeometry height="40" width="80" x="480" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=20;" value="questions dictionary" vertex="1">
+          <mxGeometry height="40" width="110" x="480" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=20;" value="topics dictionary" vertex="1">
+          <mxGeometry height="40" width="100" x="480" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=20;" value="Index.js" vertex="1">
+          <mxGeometry height="60" width="120" x="-50" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-13" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;fontSize=20;" value="" vertex="1">
+          <mxGeometry height="260" width="260" x="130" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-77" edge="1" parent="1" source="EFDKomwwiPH8DELFn48Q-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=light-dark(#000000,#33FF33);strokeWidth=4;fontSize=20;" target="EFDKomwwiPH8DELFn48Q-74">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=20;" value="Services" vertex="1">
+          <mxGeometry height="30" width="60" x="220" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=20;" value="chatMatcher.js" vertex="1">
+          <mxGeometry height="60" width="120" x="150" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=20;" value="" vertex="1">
+          <mxGeometry height="430" width="240" x="-620" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=20;" value="services&lt;div&gt;(api.js)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="200" x="-588" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-90" edge="1" parent="1" source="EFDKomwwiPH8DELFn48Q-50" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=light-dark(#000000,#7F00FF);strokeWidth=4;fontSize=20;" target="EFDKomwwiPH8DELFn48Q-89">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-108" edge="1" parent="1" source="EFDKomwwiPH8DELFn48Q-50" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;strokeWidth=4;fontSize=20;endArrow=none;" target="EFDKomwwiPH8DELFn48Q-99">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-50" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=20;" value="ChatPage.jsx" vertex="1">
+          <mxGeometry height="60" width="120" x="-775" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-53" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=20;" value="Components" vertex="1">
+          <mxGeometry height="30" width="60" x="-555" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-55" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=20;" value="&lt;font style=&quot;font-size: 33px;&quot;&gt;User input box&lt;/font&gt;" vertex="1">
+          <mxGeometry height="230" width="270" x="-1190" y="355" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-110" edge="1" parent="1" source="EFDKomwwiPH8DELFn48Q-57" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;fontSize=20;" target="EFDKomwwiPH8DELFn48Q-60">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-57" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=20;" value="main.jsx" vertex="1">
+          <mxGeometry height="60" width="120" x="-760" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-109" edge="1" parent="1" source="EFDKomwwiPH8DELFn48Q-59" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;fontSize=20;" target="EFDKomwwiPH8DELFn48Q-57">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-59" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=20;" value="index.html" vertex="1">
+          <mxGeometry height="60" width="120" x="-760" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-60" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=20;" value="App.jsx" vertex="1">
+          <mxGeometry height="60" width="120" x="-760" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-61" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=20;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="240" width="200" x="-290" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-69" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=light-dark(#000000,#33FF33);startSize=6;strokeWidth=4;fontSize=20;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-917" y="410" as="sourcePoint" />
+            <mxPoint x="-780" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-71" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.09;entryY=0.4;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=light-dark(#000000,#33FF33);strokeWidth=4;fontSize=20;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-655" y="410" as="sourcePoint" />
+            <mxPoint x="-585" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-73" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=light-dark(#000000,#33FF33);strokeWidth=4;fontSize=20;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-400" y="415" as="sourcePoint" />
+            <mxPoint x="-50" y="415" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-78" edge="1" parent="1" source="EFDKomwwiPH8DELFn48Q-74" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=light-dark(#000000,#7F00FF);strokeWidth=4;fontSize=20;" target="EFDKomwwiPH8DELFn48Q-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-74" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=20;" value="conversation.js" vertex="1">
+          <mxGeometry height="60" width="120" x="150" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-84" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=light-dark(#000000,#7F00FF);strokeWidth=4;fontSize=20;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-610" y="480" as="sourcePoint" />
+            <mxPoint x="-30" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-86" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=light-dark(#000000,#7F00FF);strokeWidth=4;fontSize=20;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-610" y="480" as="sourcePoint" />
+            <mxPoint x="-610" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-87" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=light-dark(#000000,#7F00FF);strokeWidth=5;fontSize=20;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-610" y="430" as="sourcePoint" />
+            <mxPoint x="-650" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-89" parent="1" style="html=1;whiteSpace=wrap;fontSize=20;" value="DialogueEntry.jsx" vertex="1">
+          <mxGeometry height="50" width="170" x="-610" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-94" parent="1" style="html=1;whiteSpace=wrap;fontSize=20;" value="&lt;font style=&quot;font-size: 33px;&quot;&gt;Harald Output&lt;/font&gt;" vertex="1">
+          <mxGeometry height="305" width="270" x="-1190" y="635" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-96" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=20;" value="Constants" vertex="1">
+          <mxGeometry height="30" width="60" x="-220" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-99" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=20;" value="chatConfig.jsx" vertex="1">
+          <mxGeometry height="60" width="120" x="-280" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-100" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=20;" value="glossary.jsx" vertex="1">
+          <mxGeometry height="60" width="120" x="-280" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-101" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=20;" value="homeContent.jsx" vertex="1">
+          <mxGeometry height="60" width="150" x="-280" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-106" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.389;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=4;strokeColor=light-dark(#000000,#33FF33);fontSize=20;" target="EFDKomwwiPH8DELFn48Q-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="70" y="400" as="sourcePoint" />
+            <mxPoint x="290" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-112" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=20;" value="" vertex="1">
+          <mxGeometry height="170" width="475" x="-1130" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-114" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=20;" value="legend:&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="60" x="-1110" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-122" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=4;strokeColor=light-dark(#000000,#33FF33);fontSize=20;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-1030" y="85" as="sourcePoint" />
+            <mxPoint x="-990" y="85" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-124" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=4;strokeColor=light-dark(#000000,#7F00FF);fontSize=20;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="-1020" y="120" />
+            </Array>
+            <mxPoint x="-1030" y="120" as="sourcePoint" />
+            <mxPoint x="-990" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-125" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=4;strokeColor=light-dark(#000000,#FFFFFF);dashed=1;exitX=0.047;exitY=0.833;exitDx=0;exitDy=0;exitPerimeter=0;fontSize=20;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-1109.3200000000002" y="161.61000000000013" as="sourcePoint" />
+            <mxPoint x="-990" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-131" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;= input data flow&lt;/font&gt;&lt;div&gt;&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 20px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;= response data flow&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 20px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;div&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;    &lt;/span&gt;= non data related communication&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="710" x="-1250" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-132" parent="1" style="html=1;whiteSpace=wrap;fontSize=20;" value="BackroundCrossfade.jsx" vertex="1">
+          <mxGeometry height="50" width="222" x="-610" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-91" edge="1" parent="1" source="EFDKomwwiPH8DELFn48Q-89" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1.007;entryY=0.165;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=light-dark(#000000,#7F00FF);strokeWidth=4;entryPerimeter=0;fontSize=20;" target="EFDKomwwiPH8DELFn48Q-94">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-135" parent="1" style="html=1;whiteSpace=wrap;fontSize=20;" value="SagaCard.jsx" vertex="1">
+          <mxGeometry height="50" width="170" x="-610" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-136" parent="1" style="html=1;whiteSpace=wrap;fontSize=20;" value="SettingsPanel.jsx" vertex="1">
+          <mxGeometry height="50" width="170" x="-610" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-137" parent="1" style="html=1;whiteSpace=wrap;fontSize=20;" value="TimelinePanel.jsx" vertex="1">
+          <mxGeometry height="50" width="170" x="-610" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-138" parent="1" style="html=1;whiteSpace=wrap;fontSize=20;" value="TopNavBar.jsx" vertex="1">
+          <mxGeometry height="50" width="170" x="-610" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-141" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=20;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="610" width="330" x="-290" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-142" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=20;" value="Hooks" vertex="1">
+          <mxGeometry height="30" width="60" x="-220" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-143" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=20;" value="useConversationMemory.js" vertex="1">
+          <mxGeometry height="60" width="260" x="-280" y="910" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-144" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=20;" value="useAmbientAudio.js" vertex="1">
+          <mxGeometry height="60" width="190" x="-280" y="980" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-145" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=20;" value="useldleReset.js" vertex="1">
+          <mxGeometry height="50" width="150" x="-280" y="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-146" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=20;" value="useCHatSetting.js" vertex="1">
+          <mxGeometry height="60" width="155" x="-280" y="1110" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-147" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=20;" value="useSuggestedPrompts.js" vertex="1">
+          <mxGeometry height="60" width="222" x="-280" y="1180" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-148" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=20;" value="useTypewriter.js" vertex="1">
+          <mxGeometry height="50" width="150" x="-280" y="1250" as="geometry" />
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-151" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=4;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-360" y="1169" as="sourcePoint" />
+            <mxPoint x="-290" y="1169" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-154" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=4;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-360" y="1170" as="sourcePoint" />
+            <mxPoint x="-360" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EFDKomwwiPH8DELFn48Q-155" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=4;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-450" y="590" as="sourcePoint" />
+            <mxPoint x="-450" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
